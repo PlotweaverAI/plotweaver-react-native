@@ -1,0 +1,77 @@
+{
+  "name": "@plotweaverai/react-native",
+  "version": "0.1.0",
+  "description": "The official React Native and Expo library for the PlotWeaver API: speech AI for African languages",
+  "license": "Apache-2.0",
+  "author": "PlotWeaver",
+  "homepage": "https://www.plotweaver.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PlotweaverAI/plotweaver-react-native.git"
+  },
+  "bugs": "https://github.com/PlotweaverAI/plotweaver-react-native/issues",
+  "keywords": [
+    "plotweaver",
+    "react-native",
+    "expo",
+    "text-to-speech",
+    "speech-to-text",
+    "tts",
+    "asr",
+    "voice-cloning",
+    "translation",
+    "yoruba",
+    "hausa",
+    "igbo",
+    "pidgin",
+    "african-languages",
+    "voice-agents"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "react-native": "./dist/index.mjs",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "react-native": "./dist/index.mjs",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.74"
+  },
+  "peerDependenciesMeta": {
+    "react-native": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.0",
+    "@types/react": "^19.1.0",
+    "@types/ws": "^8.5.12",
+    "jsdom": "^26.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.0",
+    "ws": "^8.18.0"
+  }
+}
