@@ -10,6 +10,8 @@ The official React Native and Expo library for the [PlotWeaver](https://www.plot
 
 Text to speech, voice cloning, speech to text (recordings and live), and translation in Yorùbá, Hausa, Igbo, Nigerian Pidgin, Nigerian English and many more African languages, from your iOS and Android app. Pure JavaScript: no native module, so it runs in Expo Go and bare React Native alike.
 
+Full guide and reference: **[www.plotweaver.app/docs/sdks/react-native](https://www.plotweaver.app/docs/sdks/react-native)**
+
 ## Install
 
 ```bash
